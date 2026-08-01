@@ -1,0 +1,16 @@
+Spanish,English,Type,Lemma,Exact Forms,Example,Topic,Grammar Tag,Comprehension,Speaking,Status,Allowed,Date Learned,Notes
+hola,hello,word,,,¡Hola! ¿Qué tal?,Greetings,,90,80,active,yes,2026-01-05,
+comer,to eat,verb,comer,como; comes; come,Yo como pan.,Food,present tense,60,40,learning,yes,2026-02-10,Know present singular forms only
+comí,I ate,verb_form,comer,,Ayer comí pollo.,Food,preterite,40,20,learning,yes,2026-03-01,
+tengo hambre,I am hungry,phrase,,,Tengo hambre ahora.,Food,,80,70,active,yes,2026-02-14,
+la cuenta,the bill,phrase,,,"La cuenta, por favor.",Restaurant,,50,30,learning,yes,2026-04-02,
+pollo,chicken,word,,,Quiero pollo.,Food,,85,75,active,yes,2026-01-20,
+agua,water,word,,,Un agua sin gas.,Drinks,,90,85,active,yes,2026-01-05,
+querer,to want,verb,querer,quiero; quieres; quiere,Quiero un café.,General,present tense,70,55,active,yes,2026-01-15,
+un café con leche,a coffee with milk,phrase,,,"Un café con leche, por favor.",Restaurant,,75,65,active,yes,2026-01-18,
+¿cuánto cuesta?,how much does it cost?,sentence,costar,cuesta,¿Cuánto cuesta el menú?,Shopping,questions,65,45,learning,yes,2026-03-12,
+me gusta,I like,grammar,gustar,gusta; gustan,Me gusta el pollo.,General,gustar structure,55,35,learning,yes,2026-03-20,Only third person forms
+la mesa,the table,word,,,Una mesa para dos.,Restaurant,,80,60,active,yes,2026-02-01,
+el camarero,the waiter,word,,,El camarero es simpático.,Restaurant,,45,25,learning,yes,2026-04-10,
+pagar,to pay,verb,pagar,pago,¿Pago con tarjeta?,Restaurant,present tense,50,30,learning,yes,2026-04-11,Only first person singular
+rico,tasty,word,,rica; ricos; ricas,¡Qué rico está!,Food,adjective,70,50,active,yes,2026-02-20,
